@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Manufacturing Dashboard</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="css/style.css"> 
+    
+</head>
+<body>
+    <div class="sidebar">
+        <h2> 🏭 Manufacturing ai</h2>
+        <nav> 
+            <button onclick="showSection('dashboard')" class="nav-btn active">Dashboard</button>
+            <button onclick="showSection('schedule')" class="nav-btn">Scheduler</button>
+            <button onclick="showSection('ai')" class="nav-btn">AI assistant</button>
+            <button onclick="showSection('import')" class="nav-btn">Import Data</button>
+        </nav>
+    </div>
+    <div class="main-content">
+        <div id="dashboard" class="section active">
+            <h1> manufacturering overview</h1>
+            <div class="kpi-grid">
+                <div class="kpi-card"> <h3>OEE</h3> <div class="kpi-value" id="kpi-oee">--%</div> </div> 
+                <div class="kpi-card"> <h3>Availability</h3> <div class="kpi-value" id="kpi-avail">--%</div> </div>
+                <div class="kpi-card"> <h3>Performance</h3> <div class="kpi-value" id="perf">--%</div> </div>
+                <div class="kpi-card"> <h3>Quality</h3> <div class="kpi-value" id="kpi-qual">--%</div> </div>
+            </div>
+            <div class="chart-grid">
+                <div class="chart-container"><canvas id="oeechart"></canvas> </div>
+                <div class="chart-container"><canvas id="productionChart"></canvas></div>
+            </div>           
+        </div>
+        <div id="schedule" class="section">
+            <h1>Production Scheduler</h1>
+            <botton onclick="generateSchedule" class="btn-primary"> Generate Optimized Schedule</botton>
+            <div id="gantt-chart" Class="gantt-container"></div>
+        </div>
+        <div id="ai" class="section">
+            <h1> AI Manufacturing Assisant</h1>
+            <div class="chart-container">
+                <div id="chart-messages" class="chart-messages">
+                    <div class=message.bot>Hello! I'm our manudfacturing AI. Ask me about OEE, production, downtime, scheduling, or quality.</div>
+                </div>
+                <div class="chart-input">
+                    <input type="text" id="chart-input" placeholder="Ask me anything..." onkeypress="if(event.key==='Enter')sendMessage()">
+                    <button onclick="sendMessage" class="btn-primary">Send</button>
+                </div>
+            </div>
+        </div>
+        <div id="import" class="section">
+            <h1>Import production data</h1>
+            <div class="upload-box">
+                <input type="file" id="excel-file" accept=".xlsx,.xls">
+                <botton onclick="uploadfile()" class="btn-primary">Upload Excel</botton>
+                <p id="upload-status"></p>
+            </div>
+        </div>
+    </div>
+    <script src="js/app.js"></script>
+</body>
+</html>
