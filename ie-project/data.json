@@ -1,0 +1,208 @@
+{
+  "machines": [
+    {
+      "id": "M1",
+      "name": "Imported Work Center",
+      "line": "Imported",
+      "status": "Unknown",
+      "efficiency": 0
+    }
+  ],
+  "production_records": [],
+  "downtime_records": [
+    {
+      "id": "D1786478887102-340",
+      "date": "N/A",
+      "machine_id": "M1",
+      "duration_minutes": 120,
+      "reason": "Tool Wear",
+      "category": "Tool Wear"
+    },
+    {
+      "id": "D1786478887102-986",
+      "date": "N/A",
+      "machine_id": "M1",
+      "duration_minutes": 80,
+      "reason": "Filament Jam",
+      "category": "Filament Jam"
+    },
+    {
+      "id": "D1786478887102-175",
+      "date": "N/A",
+      "machine_id": "M1",
+      "duration_minutes": 45,
+      "reason": "Unscheduled Maintenance",
+      "category": "Unscheduled Maintenance"
+    },
+    {
+      "id": "D1786478887102-426",
+      "date": "N/A",
+      "machine_id": "M1",
+      "duration_minutes": 30,
+      "reason": "Operator Absence",
+      "category": "Operator Absence"
+    },
+    {
+      "id": "D1786478887103-5",
+      "date": "N/A",
+      "machine_id": "M1",
+      "duration_minutes": 15,
+      "reason": "Power Spike",
+      "category": "Power Spike"
+    }
+  ],
+  "quality_records": [],
+  "jobs": [
+    {
+      "id": "J101",
+      "name": "Gear Set A",
+      "customer": "Imported",
+      "priority": 1,
+      "deadline": "2026-08-12",
+      "status": "Pending",
+      "quantity": 0
+    },
+    {
+      "id": "J102",
+      "name": "Housing Bracket",
+      "customer": "Imported",
+      "priority": 3,
+      "deadline": "2026-08-10",
+      "status": "Pending",
+      "quantity": 0
+    },
+    {
+      "id": "J103",
+      "name": "Shaft Mount",
+      "customer": "Imported",
+      "priority": 2,
+      "deadline": "2026-08-15",
+      "status": "Pending",
+      "quantity": 0
+    },
+    {
+      "id": "J104",
+      "name": "Flange Adapter",
+      "customer": "Imported",
+      "priority": 4,
+      "deadline": "2026-08-11",
+      "status": "Pending",
+      "quantity": 0
+    },
+    {
+      "id": "J105",
+      "name": "Valve Casing",
+      "customer": "Imported",
+      "priority": 2,
+      "deadline": "2026-08-14",
+      "status": "Pending",
+      "quantity": 0
+    }
+  ],
+  "operations": [
+    {
+      "id": "O1786478887099-817",
+      "job_id": "J101",
+      "machine_id": "M1",
+      "duration": 240,
+      "sequence": 1,
+      "start_time": "2026-08-11T06:00:00.000Z",
+      "end_time": "2026-08-11T10:00:00.000Z",
+      "job_name": "Gear Set A",
+      "customer": "Imported",
+      "start_offset_min": 0,
+      "end_offset_min": 240
+    },
+    {
+      "id": "O1786478887099-816",
+      "job_id": "J103",
+      "machine_id": "M1",
+      "duration": 360,
+      "sequence": 1,
+      "start_time": "2026-08-11T10:00:00.000Z",
+      "end_time": "2026-08-11T16:00:00.000Z",
+      "job_name": "Shaft Mount",
+      "customer": "Imported",
+      "start_offset_min": 240,
+      "end_offset_min": 600
+    },
+    {
+      "id": "O1786478887102-623",
+      "job_id": "J105",
+      "machine_id": "M1",
+      "duration": 300,
+      "sequence": 1,
+      "start_time": "2026-08-11T16:00:00.000Z",
+      "end_time": "2026-08-11T21:00:00.000Z",
+      "job_name": "Valve Casing",
+      "customer": "Imported",
+      "start_offset_min": 600,
+      "end_offset_min": 900
+    },
+    {
+      "id": "O1786478887099-617",
+      "job_id": "J102",
+      "machine_id": "M1",
+      "duration": 120,
+      "sequence": 1,
+      "start_time": "2026-08-11T21:00:00.000Z",
+      "end_time": "2026-08-11T23:00:00.000Z",
+      "job_name": "Housing Bracket",
+      "customer": "Imported",
+      "start_offset_min": 900,
+      "end_offset_min": 1020
+    },
+    {
+      "id": "O1786478887099-522",
+      "job_id": "J104",
+      "machine_id": "M1",
+      "duration": 60,
+      "sequence": 1,
+      "start_time": "2026-08-11T23:00:00.000Z",
+      "end_time": "2026-08-12T00:00:00.000Z",
+      "job_name": "Flange Adapter",
+      "customer": "Imported",
+      "start_offset_min": 1020,
+      "end_offset_min": 1080
+    }
+  ],
+  "alerts": [
+    {
+      "id": "A1786478887102-473",
+      "title": "Downtime imported",
+      "message": "Tool Wear on Imported Machine",
+      "severity": "warning",
+      "timestamp": "N/A"
+    },
+    {
+      "id": "A1786478887102-84",
+      "title": "Downtime imported",
+      "message": "Filament Jam on Imported Machine",
+      "severity": "warning",
+      "timestamp": "N/A"
+    },
+    {
+      "id": "A1786478887102-540",
+      "title": "Downtime imported",
+      "message": "Unscheduled Maintenance on Imported Machine",
+      "severity": "warning",
+      "timestamp": "N/A"
+    },
+    {
+      "id": "A1786478887102-693",
+      "title": "Downtime imported",
+      "message": "Operator Absence on Imported Machine",
+      "severity": "warning",
+      "timestamp": "N/A"
+    },
+    {
+      "id": "A1786478887103-802",
+      "title": "Downtime imported",
+      "message": "Power Spike on Imported Machine",
+      "severity": "warning",
+      "timestamp": "N/A"
+    }
+  ],
+  "shifts": [],
+  "products": []
+}
